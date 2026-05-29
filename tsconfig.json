@@ -1,0 +1,27 @@
+{
+  "extends": "plasmo/templates/tsconfig.base",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "~*": ["src/*"],
+      "~/*": ["src/*"]
+    },
+    "strict": true,
+    "noImplicitOverride": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "types": ["chrome", "node"]
+  },
+  "include": [
+    ".plasmo/index.d.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "src/contents/**/*.ts",
+    "background.ts",
+    "contents/**/*.ts",
+    "popup.tsx",
+    "options.tsx",
+    "sidepanel.tsx"
+  ],
+  "exclude": ["node_modules", "build", "dist"]
+}

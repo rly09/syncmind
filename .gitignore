@@ -1,0 +1,9 @@
+node_modules
+build
+dist
+.plasmo
+.parcel-cache
+.env
+.env.*
+*.log
+*.tsbuildinfo
